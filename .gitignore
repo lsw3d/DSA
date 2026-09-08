@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Тесты и покрытие
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Временные файлы Office (блокировка при открытом .docx)
+~$*
+
+# Логи и локальные настройки
+*.log
+.env
+.env.*
